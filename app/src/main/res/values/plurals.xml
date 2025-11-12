@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <plurals name="cart_item_count">
+        <!-- 1 -->
+        <item quantity="one">Subtotal (%1$d item)</item>
+        <!-- >1 -->
+        <item quantity="other">Subtotal (%1$d items)</item>
+    </plurals>
+</resources>
